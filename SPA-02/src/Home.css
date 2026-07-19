@@ -1,0 +1,39 @@
+/* Full page styling */
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.home-title {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Paragraph */
+.home-text {
+  font-size: 1.2rem;
+  max-width: 600px;
+  line-height: 1.6;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+
+/* Hover effect */
+.home-text:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transition: 0.3s ease;
+}
